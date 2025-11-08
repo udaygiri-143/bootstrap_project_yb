@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+  }
+form .form-control {
+    border-radius: 6px;
+  }
+  
+  form button {
+    width: 100%;
+    border-radius: 6px;
+  }
+  

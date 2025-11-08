@@ -1,0 +1,8 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+  }
+.card img{
+    height: 300px;
+    object-fit: cover;
+}

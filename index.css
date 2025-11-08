@@ -1,0 +1,18 @@
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+  }
+  
+  .banner {
+    height: 70vh;
+    width: 100%;
+    background-size: contain;
+    background-position: center;
+  }
+  
+  .card img {
+    height: 350px;
+    object-fit: cover;
+  }
+  
